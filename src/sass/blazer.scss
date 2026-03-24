@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.image{
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px 0;
+    flex-direction: column;
+    position: relative;
+    img{
+        height: 48%;
+        width: 98%;
+        box-shadow: 0 5px 10px #1a1b1c;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+    a{
+        position: absolute;
+        bottom: 0%;
+        right: 2%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .image img{
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        object-fit: contain;
+    }
+}
